@@ -1,0 +1,21 @@
+{
+  "_comment": "Amostra ilustrativa de saída do Checkov contra environments/vulnerable-stack. Gere a versão real com scans/run-checkov.sh",
+  "summary": {
+    "passed": 6,
+    "failed": 19,
+    "skipped": 0,
+    "resource_count": 14
+  },
+  "failed_checks_sample": [
+    { "check_id": "CKV_AWS_20", "resource": "aws_s3_bucket.this", "check_name": "S3 Bucket has an ACL defined which allows public READ access", "case": "CLD-001" },
+    { "check_id": "CKV_AWS_21", "resource": "aws_s3_bucket.this", "check_name": "S3 Bucket has versioning disabled", "case": "CLD-001" },
+    { "check_id": "CKV_AWS_18", "resource": "aws_s3_bucket.this", "check_name": "S3 Bucket does not have access logging configured", "case": "CLD-001" },
+    { "check_id": "CKV_AWS_40", "resource": "aws_iam_role_policy.wildcard", "check_name": "Ensure IAM policies do not allow full '*' administrative privileges", "case": "CLD-002" },
+    { "check_id": "CKV_AWS_24", "resource": "aws_security_group.app", "check_name": "Ensure no security groups allow ingress from 0.0.0.0:0 to port 22", "case": "CLD-003" },
+    { "check_id": "CKV_AWS_23", "resource": "aws_security_group.app", "check_name": "Ensure every security group rule has a description", "case": "CLD-003" },
+    { "check_id": "CKV_AWS_16", "resource": "aws_db_instance.this", "check_name": "Ensure all data stored in RDS is securely encrypted at rest", "case": "CLD-004" },
+    { "check_id": "CKV_AWS_17", "resource": "aws_db_instance.this", "check_name": "Ensure RDS instances are not publicly accessible", "case": "CLD-004" },
+    { "check_id": "CKV_AWS_58", "resource": "aws_eks_cluster.this", "check_name": "Ensure EKS Cluster has Control Plane Logging enabled", "case": "CLD-005" },
+    { "check_id": "CKV_AWS_39", "resource": "aws_eks_cluster.this", "check_name": "Ensure Amazon EKS public endpoint not accessible to 0.0.0.0/0", "case": "CLD-005" }
+  ]
+}

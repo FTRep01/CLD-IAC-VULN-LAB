@@ -1,0 +1,10 @@
+# Baseline de exceção — usado apenas para casos DOCUMENTADOS e aceitos
+# como risco residual. Nunca usar para "silenciar" achados sem revisão.
+#
+# Exemplo (comentado): suprimir CKV_AWS_18 apenas no bucket de logs de acesso,
+# pois logging não se aplica a si mesmo.
+#
+# skip-check:
+#   - id: CKV_AWS_18
+#     path: modules/s3-bucket/secure
+#     comment: "Bucket de access-logs não precisa de logging próprio (CLD-001)"

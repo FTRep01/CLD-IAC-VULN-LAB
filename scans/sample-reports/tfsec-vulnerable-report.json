@@ -1,0 +1,12 @@
+{
+  "_comment": "Amostra ilustrativa de saída do tfsec contra environments/vulnerable-stack.",
+  "results_sample": [
+    { "rule_id": "aws-s3-block-public-acls",      "severity": "CRITICAL", "resource": "aws_s3_bucket_public_access_block.this", "case": "CLD-001" },
+    { "rule_id": "aws-s3-enable-bucket-encryption","severity": "HIGH",     "resource": "aws_s3_bucket.this", "case": "CLD-001" },
+    { "rule_id": "aws-iam-no-policy-wildcards",    "severity": "CRITICAL", "resource": "aws_iam_role_policy.wildcard", "case": "CLD-002" },
+    { "rule_id": "aws-vpc-no-public-ingress-sgr",  "severity": "CRITICAL", "resource": "aws_security_group.app", "case": "CLD-003" },
+    { "rule_id": "aws-rds-encrypt-instance-storage-data","severity": "HIGH","resource": "aws_db_instance.this", "case": "CLD-004" },
+    { "rule_id": "aws-eks-no-public-cluster-access-to-cidr","severity": "CRITICAL","resource": "aws_eks_cluster.this", "case": "CLD-005" }
+  ],
+  "summary": { "critical": 3, "high": 3, "medium": 0, "low": 0 }
+}

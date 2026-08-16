@@ -1,0 +1,12 @@
+{
+  "_comment": "Amostra ilustrativa de saída do Checkov contra environments/secure-stack após remediação.",
+  "summary": {
+    "passed": 24,
+    "failed": 0,
+    "skipped": 1,
+    "resource_count": 18
+  },
+  "skipped_checks_sample": [
+    { "check_id": "CKV_AWS_18", "resource": "aws_s3_bucket.access_logs", "reason": "Bucket de destino de logging não precisa de logging próprio (ver checkov-baseline.yaml)" }
+  ]
+}

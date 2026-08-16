@@ -1,0 +1,10 @@
+region                = "us-east-1"
+project_prefix        = "cld-lab"
+vpc_id                = "vpc-xxxxxxxx"
+vpc_cidr              = "10.0.0.0/16"
+alb_sg_id             = "sg-xxxxxxxx"
+subnet_ids            = ["subnet-aaaa", "subnet-bbbb"]
+db_subnet_group_name  = "cld-lab-db-subnet-group"
+eks_cluster_role_arn  = "arn:aws:iam::123456789012:role/eks-cluster-role"
+log_group_arn         = "arn:aws:logs:us-east-1:123456789012:log-group:/cld-lab/app"
+corporate_cidrs       = ["203.0.113.0/24"]
